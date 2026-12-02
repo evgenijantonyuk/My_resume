@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Антонюк Евгений — Frontend-разработчик (React / JavaScript)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page">
+
+  <!-- Всплывающее уведомление при копировании -->
+  <div class="toast" id="toast" role="status" aria-live="polite">Скопировано в буфер обмена</div>
+
+  <div class="resume">
+    <!-- Левая колонка (Сайдбар) -->
+    <aside class="sidebar">
+      <div class="sidebar__photo-wrapper">
+        <img
+          src="./img/avatar.jpg"
+          alt="Антонюк Евгений — Frontend-разработчик"
+          class="sidebar__photo"
+        />
+      </div>
+
+      <!-- Контакты -->
+      <section class="sidebar__section">
+        <h2 class="sidebar__title">КОНТАКТЫ</h2>
+        <ul class="contacts">
+          <li class="contacts__item">
+            <span class="contacts__label">Email (предпочтительно):</span>
+            <div class="contacts__row">
+              <a href="mailto:evgenijantonyuk@gmail.com" class="contacts__link">evgenijantonyuk@gmail.com</a>
+              <button type="button" class="contacts__copy" data-copy="evgenijantonyuk@gmail.com" title="Скопировать Email" aria-label="Скопировать Email">📋</button>
+            </div>
+          </li>
+          <li class="contacts__item">
+            <span class="contacts__label">Telegram:</span>
+            <div class="contacts__row">
+              <a href="https://t.me/Evgenij_Antonyuk" target="_blank" rel="noopener noreferrer" class="contacts__link">@Evgenij_Antonyuk</a>
+              <button type="button" class="contacts__copy" data-copy="@Evgenij_Antonyuk" title="Скопировать Telegram" aria-label="Скопировать Telegram">📋</button>
+            </div>
+          </li>
+          <li class="contacts__item">
+            <span class="contacts__label">Телефон:</span>
+            <div class="contacts__row">
+              <a href="tel:+79609441678" class="contacts__link">+7 (960) 944-16-78</a>
+              <button type="button" class="contacts__copy" data-copy="+79609441678" title="Скопировать телефон" aria-label="Скопировать телефон">📋</button>
+            </div>
+          </li>
+          <li class="contacts__item">
+            <span class="contacts__label">Локация и формат:</span>
+            <p class="contacts__text">Барнаул, Алтайский край<br />Удаленная работа, командировки</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Репозитории -->
+      <section class="sidebar__section">
+        <h2 class="sidebar__title">РЕПОЗИТОРИИ С КОДОМ</h2>
+        <div class="repos">
+          <a href="https://github.com/evgenijantonyuk" target="_blank" rel="noopener noreferrer" class="repos__btn">
+            GitHub: evgenijantonyuk
+          </a>
+          <a href="https://gitverse.ru/evgenijantonyuk" target="_blank" rel="noopener noreferrer" class="repos__btn">
+            GitVerse: evgenijantonyuk
+          </a>
+        </div>
+      </section>
+
+      <!-- Навыки -->
+      <section class="sidebar__section">
+        <h2 class="sidebar__title">КЛЮЧЕВЫЕ НАВЫКИ</h2>
+
+        <div class="skills-group">
+          <h3 class="skills-group__subtitle">Стек разработки:</h3>
+          <ul class="skills-list">
+            <li class="skills-list__tag">JavaScript (ES6+)</li>
+            <li class="skills-list__tag">TypeScript</li>
+            <li class="skills-list__tag">React</li>
+            <li class="skills-list__tag">Redux</li>
+            <li class="skills-list__tag">HTML5</li>
+            <li class="skills-list__tag">CSS3</li>
+            <li class="skills-list__tag">SCSS</li>
+            <li class="skills-list__tag">CSS Modules</li>
+          </ul>
+        </div>
+
+        <div class="skills-group">
+          <h3 class="skills-group__subtitle">Инструменты и сборка:</h3>
+          <ul class="skills-list">
+            <li class="skills-list__tag">Vite</li>
+            <li class="skills-list__tag">Git</li>
+            <li class="skills-list__tag">GitHub</li>
+            <li class="skills-list__tag">GitVerse</li>
+            <li class="skills-list__tag">GitHub Pages</li>
+          </ul>
+        </div>
+
+        <div class="skills-group">
+          <h3 class="skills-group__subtitle">Дизайн и макеты:</h3>
+          <ul class="skills-list">
+            <li class="skills-list__tag">Figma</li>
+            <li class="skills-list__tag">Pixso</li>
+            <li class="skills-list__tag">Photoshop</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Языки -->
+      <section class="sidebar__section">
+        <h2 class="sidebar__title">ЯЗЫКИ</h2>
+        <ul class="languages">
+          <li class="languages__item">
+            <strong class="languages__name">Русский</strong> — родной
+          </li>
+          <li class="languages__item">
+            <strong class="languages__name">Английский</strong> — B1 / Средний
+            <span class="languages__note">(чтение тех. документации)</span>
+          </li>
+        </ul>
+      </section>
+    </aside>
+
+    <!-- Правая колонка (Основной контент) -->
+    <main class="main">
+      <header class="header">
+        <div class="header__top">
+          <div>
+            <h1 class="header__name">Антонюк Евгений</h1>
+            <p class="header__role">Frontend-разработчик (React / JavaScript)</p>
+          </div>
+          <div class="header__controls">
+            <button type="button" class="header__icon-btn" id="themeToggle" title="Переключить тему" aria-label="Переключить тему">
+              🌓
+            </button>
+<!--            <button type="button" class="header__contact-btn" id="openContactModal">-->
+<!--              Написать-->
+<!--            </button>-->
+            <button type="button" class="header__print-btn" id="printBtn">
+              Сохранить в PDF
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- О себе -->
+      <section class="section">
+        <h2 class="section__title">О СЕБЕ</h2>
+        <p class="about__paragraph">
+          Frontend-разработчик со стеком JavaScript, TypeScript и React. В веб-разработку перешел осознанно из экспертной и научной среды (опыт работы экспертом-криминалистом и специалистом в университетском гербарии).
+        </p>
+        <p class="about__paragraph">
+          Предыдущий бэкграунд сформировал системный подход, высокую внимательность к деталям, умение работать со сложными массивами структурированных данных и строго соблюдать регламенты. Эти качества напрямую применяю при проектировании архитектуры интерфейсов, написании чистого кода и отладке.
+        </p>
+        <p class="about__paragraph">
+          Имею практический опыт адаптивной верстки и создания SPA-приложений, уверенно владею Git. Быстро погружаюсь в новую предметную область, умею работать с технической документацией и доводить задачи до релиза.
+        </p>
+      </section>
+
+      <!-- Проектный опыт -->
+      <section class="section">
+        <div class="section__head">
+          <h2 class="section__title section__title--no-border">ПРОЕКТНЫЙ ОПЫТ</h2>
+          <div class="filters" role="group" aria-label="Фильтр проектов">
+            <button type="button" class="filters__btn filters__btn--active" data-filter="all">Все (4)</button>
+            <button type="button" class="filters__btn" data-filter="react">React / Vite</button>
+            <button type="button" class="filters__btn" data-filter="js">Vanilla JS</button>
+          </div>
+        </div>
+
+        <p class="section__subtitle">
+          <strong class="section__position">Frontend-разработчик</strong>
+          <span class="section__divider">|</span>
+          <span class="section__period">Май 2026 — настоящее время</span>
+        </p>
+
+        <div class="projects" id="projectsList">
+          <!-- Проект 1 -->
+          <article class="project" data-category="react">
+            <div class="project__header">
+              <h3 class="project__title">1. Oxytropis Dataset — интерактивный ботанический определитель</h3>
+              <div class="project__actions">
+                <a href="https://evgenijantonyuk.github.io/react_Oxytropis-dataset/" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--demo">Демо</a>
+                <a href="https://github.com/evgenijantonyuk/react_Oxytropis-dataset" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--code">Код</a>
+              </div>
+            </div>
+            <p class="project__stack">
+              <strong class="project__stack-label">Стек:</strong> React, JavaScript (ES6+), Vite, CSS Modules, HTML5, GitHub Pages.
+            </p>
+            <ul class="project__list">
+              <li class="project__item">Разработал SPA-приложение на React для работы со структурированными массивами морфологических данных и библиографических источников по роду <em>Oxytropis</em>.</li>
+              <li class="project__item">Реализовал интерактивный определитель видов, динамическую фильтрацию таблиц, просмотр изображений и модуль анализа морфологических признаков.</li>
+              <li class="project__item">Настроил модульную стилизацию компонентов и автоматический деплой на GitHub Pages через Vite.</li>
+            </ul>
+          </article>
+
+          <!-- Проект 2 -->
+          <article class="project" data-category="js">
+            <div class="project__header">
+              <h3 class="project__title">2. Интернет-магазин мебели</h3>
+              <div class="project__actions">
+                <a href="https://evgenijantonyuk.github.io/SkyPro_site_first/" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--demo">Демо</a>
+                <a href="https://github.com/evgenijantonyuk/SkyPro_site_first" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--code">Код</a>
+              </div>
+            </div>
+            <p class="project__stack">
+              <strong class="project__stack-label">Стек:</strong> HTML5, CSS3, JavaScript.
+            </p>
+            <ul class="project__list">
+              <li class="project__item">Сверстал главную страницу с каталогом и страницу списка товаров с карточками.</li>
+              <li class="project__item">Реализовал поиск, фильтрацию товаров, форму оформления заказа, модальные окна и интерактивную корзину.</li>
+              <li class="project__item">Обеспечил адаптивность под мобильные устройства и кроссбраузерность.</li>
+            </ul>
+          </article>
+
+          <!-- Проект 3 -->
+          <article class="project" data-category="js">
+            <div class="project__header">
+              <h3 class="project__title">3. Интерактивный лендинг с мини-играми</h3>
+              <div class="project__actions">
+                <a href="https://evgenijantonyuk.github.io/SkyPro-cours/" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--demo">Демо</a>
+                <a href="https://github.com/evgenijantonyuk/SkyPro-cours" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--code">Код</a>
+              </div>
+            </div>
+            <p class="project__stack">
+              <strong class="project__stack-label">Стек:</strong> HTML5, CSS3, Vanilla JavaScript.
+            </p>
+            <ul class="project__list">
+              <li class="project__item">Разработал приветственный экран и игровую логику для 6 браузерных мини-игр («Викторина», «Угадай число», «Переверни текст», «Простая арифметика», «Камень, ножницы, бумага», «Генератор случайных цветов»).</li>
+              <li class="project__item">Реализовал взаимодействие с пользователем через работу с DOM, обработчики событий и генерацию данных.</li>
+            </ul>
+          </article>
+
+          <!-- Проект 4 -->
+          <article class="project" data-category="js">
+            <div class="project__header">
+              <h3 class="project__title">4. LIR — лендинг юридической компании</h3>
+              <div class="project__actions">
+                <a href="https://evgenijantonyuk.github.io/freelans-law/" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--demo">Демо</a>
+                <a href="https://github.com/evgenijantonyuk/freelans-law" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--code">Код</a>
+              </div>
+            </div>
+            <p class="project__stack">
+              <strong class="project__stack-label">Стек:</strong> HTML5, CSS3, JavaScript.
+            </p>
+            <ul class="project__list">
+              <li class="project__item">Выполнил адаптивную верстку коммерческого лендинга юридической компании по макету.</li>
+              <li class="project__item">Настроил интерактивные элементы интерфейса: слайдер, модальные окна и формы обратной связи.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Модальное окно быстрой связи -->
+  <div class="modal" id="contactModal" aria-hidden="true">
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal__close" data-modal-close aria-label="Закрыть">&times;</button>
+      <h2 class="modal__title" id="modalTitle">Связаться с кандидатом</h2>
+      <p class="modal__subtitle">Сообщение будет подготовлено для отправки на <strong>evgenijantonyuk@gmail.com</strong></p>
+      
+      <form class="modal__form" id="quickMessageForm">
+        <div class="modal__field">
+          <label class="modal__label" for="senderName">Ваше имя / Компания</label>
+          <input class="modal__input" type="text" id="senderName" required placeholder="Иван, HR TechCorp" />
+        </div>
+        <div class="modal__field">
+          <label class="modal__label" for="senderMessage">Текст предложения</label>
+          <textarea class="modal__textarea" id="senderMessage" rows="4" required placeholder="Здравствуйте, Евгений! Хотим пригласить вас на собеседование..."></textarea>
+        </div>
+        <button type="submit" class="modal__submit">Открыть в почтовом клиенте</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
