@@ -8,8 +8,36 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+
+  <!-- Yandex.Metrika counter -->
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=114857671', 'ym');
+
+    ym(114857671, 'init', {
+      webvisor: true,
+      clickmap: true,
+      ecommerce: 'dataLayer',
+      referrer: document.referrer,
+      url: location.href,
+      accurateTrackBounce: true,
+      trackLinks: true
+    });
+  </script>
+  <!-- /Yandex.Metrika counter -->
 </head>
 <body class="page">
+  <!-- Yandex.Metrika counter (noscript) -->
+  <noscript>
+    <div>
+      <img src="https://mc.yandex.ru/watch/114857671" style="position:absolute; left:-9999px;" alt="" />
+    </div>
+  </noscript>
+  <!-- /Yandex.Metrika counter -->
 
   <!-- Всплывающее уведомление при копировании -->
   <div class="toast" id="toast" role="status" aria-live="polite">Скопировано в буфер обмена</div>
@@ -32,21 +60,21 @@
           <li class="contacts__item">
             <span class="contacts__label">Email (предпочтительно):</span>
             <div class="contacts__row">
-              <a href="mailto:evgenijantonyuk@gmail.com" class="contacts__link">evgenijantonyuk@gmail.com</a>
+              <a href="mailto:evgenijantonyuk@gmail.com" class="contacts__link" data-goal="contact_email">evgenijantonyuk@gmail.com</a>
               <button type="button" class="contacts__copy" data-copy="evgenijantonyuk@gmail.com" title="Скопировать Email" aria-label="Скопировать Email">📋</button>
             </div>
           </li>
           <li class="contacts__item">
             <span class="contacts__label">Telegram:</span>
             <div class="contacts__row">
-              <a href="https://t.me/Evgenij_Antonyuk" target="_blank" rel="noopener noreferrer" class="contacts__link">@Evgenij_Antonyuk</a>
+              <a href="https://t.me/Evgenij_Antonyuk" target="_blank" rel="noopener noreferrer" class="contacts__link" data-goal="contact_telegram">@Evgenij_Antonyuk</a>
               <button type="button" class="contacts__copy" data-copy="@Evgenij_Antonyuk" title="Скопировать Telegram" aria-label="Скопировать Telegram">📋</button>
             </div>
           </li>
           <li class="contacts__item">
             <span class="contacts__label">Телефон:</span>
             <div class="contacts__row">
-              <a href="tel:+79609441678" class="contacts__link">+7 (960) 944-16-78</a>
+              <a href="tel:+79609441678" class="contacts__link" data-goal="contact_phone">+7 (960) 944-16-78</a>
               <button type="button" class="contacts__copy" data-copy="+79609441678" title="Скопировать телефон" aria-label="Скопировать телефон">📋</button>
             </div>
           </li>
@@ -61,10 +89,10 @@
       <section class="sidebar__section">
         <h2 class="sidebar__title">РЕПОЗИТОРИИ С КОДОМ</h2>
         <div class="repos">
-          <a href="https://github.com/evgenijantonyuk" target="_blank" rel="noopener noreferrer" class="repos__btn">
+          <a href="https://github.com/evgenijantonyuk" target="_blank" rel="noopener noreferrer" class="repos__btn" data-goal="repo_github">
             GitHub: evgenijantonyuk
           </a>
-          <a href="https://gitverse.ru/evgenijantonyuk" target="_blank" rel="noopener noreferrer" class="repos__btn">
+          <a href="https://gitverse.ru/evgenijantonyuk" target="_blank" rel="noopener noreferrer" class="repos__btn" data-goal="repo_gitverse">
             GitVerse: evgenijantonyuk
           </a>
         </div>
@@ -150,7 +178,7 @@
       <section class="section">
         <h2 class="section__title">О СЕБЕ</h2>
         <p class="about__paragraph">
-          Frontend-разработчик со стеком JavaScript, TypeScript и React. В веб-разработку перешел осознанно из экспертной и научной среды (опыт работы экспертом-криминалистом и специалистом в университетском гербарии).
+          Frontend-разработчик со стеком JavaScript, TypeScript и React. В веб-разработку перешел осознанно из экспертной и научной среды (опыт работы экспертом-криминалистом МВД и работы в университете).
         </p>
         <p class="about__paragraph">
           Предыдущий бэкграунд сформировал системный подход, высокую внимательность к деталям, умение работать со сложными массивами структурированных данных и строго соблюдать регламенты. Эти качества напрямую применяю при проектировании архитектуры интерфейсов, написании чистого кода и отладке.
@@ -183,8 +211,8 @@
             <div class="project__header">
               <h3 class="project__title">1. Oxytropis Dataset — интерактивный ботанический определитель</h3>
               <div class="project__actions">
-                <a href="https://evgenijantonyuk.github.io/react_Oxytropis-dataset/" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--demo">Демо</a>
-                <a href="https://github.com/evgenijantonyuk/react_Oxytropis-dataset" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--code">Код</a>
+                <a href="https://evgenijantonyuk.github.io/react_Oxytropis-dataset/" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--demo" data-goal="project_demo">Демо</a>
+                <a href="https://github.com/evgenijantonyuk/react_Oxytropis-dataset" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--code" data-goal="project_code">Код</a>
               </div>
             </div>
             <p class="project__stack">
@@ -202,8 +230,8 @@
             <div class="project__header">
               <h3 class="project__title">2. Интернет-магазин мебели</h3>
               <div class="project__actions">
-                <a href="https://evgenijantonyuk.github.io/SkyPro_site_first/" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--demo">Демо</a>
-                <a href="https://github.com/evgenijantonyuk/SkyPro_site_first" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--code">Код</a>
+                <a href="https://evgenijantonyuk.github.io/SkyPro_site_first/" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--demo" data-goal="project_demo">Демо</a>
+                <a href="https://github.com/evgenijantonyuk/SkyPro_site_first" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--code" data-goal="project_code">Код</a>
               </div>
             </div>
             <p class="project__stack">
@@ -221,8 +249,8 @@
             <div class="project__header">
               <h3 class="project__title">3. Интерактивный лендинг с мини-играми</h3>
               <div class="project__actions">
-                <a href="https://evgenijantonyuk.github.io/SkyPro-cours/" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--demo">Демо</a>
-                <a href="https://github.com/evgenijantonyuk/SkyPro-cours" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--code">Код</a>
+                <a href="https://evgenijantonyuk.github.io/SkyPro-cours/" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--demo" data-goal="project_demo">Демо</a>
+                <a href="https://github.com/evgenijantonyuk/SkyPro-cours" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--code" data-goal="project_code">Код</a>
               </div>
             </div>
             <p class="project__stack">
@@ -239,8 +267,8 @@
             <div class="project__header">
               <h3 class="project__title">4. LIR — лендинг юридической компании</h3>
               <div class="project__actions">
-                <a href="https://evgenijantonyuk.github.io/freelans-law/" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--demo">Демо</a>
-                <a href="https://github.com/evgenijantonyuk/freelans-law" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--code">Код</a>
+                <a href="https://evgenijantonyuk.github.io/freelans-law/" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--demo" data-goal="project_demo">Демо</a>
+                <a href="https://github.com/evgenijantonyuk/freelans-law" target="_blank" rel="noopener noreferrer" class="project__btn project__btn--code" data-goal="project_code">Код</a>
               </div>
             </div>
             <p class="project__stack">
@@ -256,7 +284,7 @@
     </main>
   </div>
 
-  <!-- Модальное окно быстрой связи -->
+  <!-- Модальное окно -->
   <div class="modal" id="contactModal" aria-hidden="true">
     <div class="modal__overlay" data-modal-close></div>
     <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
